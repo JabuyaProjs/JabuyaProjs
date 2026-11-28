@@ -1,5 +1,5 @@
 # 💫 About Me:
-A 15 Year Old Student Who's In looooove with Java<br>Based In Nairobi, Kenya<br>I use ARCH BTW 😉(occasionally 😂)<br>Currently Working on a social media app called SpeakUP😁<br>This is basically My Internet Headquarters
+ Rust is basically my life<br>Based In Nairobi, Kenya<br>I use ARCH BTW 😉(occasionally 😂)<br>Currently Working on a social media app called SpeakUP😁<br>This is basically My Internet Headquarters
 
 
 ## 🌐 Socials:
